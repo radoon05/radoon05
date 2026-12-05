@@ -1,0 +1,91 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1180" height="440" viewBox="0 0 1180 440" role="img" aria-label="Radoon's featured projects">
+<style>
+@keyframes glow { 0%,100% { opacity:.85 } 50% { opacity:1 } }
+@media (prefers-reduced-motion: reduce) { * { animation:none !important } }
+</style>
+
+<g transform="translate(0,0)">
+  <clipPath id="cp1"><rect width="380" height="210" rx="18"/></clipPath>
+  <g clip-path="url(#cp1)">
+    <rect width="380" height="210" fill="#0f172a"/>
+    <circle cx="360" cy="10" r="110" fill="#00ADD8" fill-opacity="0.10"/>
+  </g>
+  <rect x="0.75" y="0.75" width="378.5" height="208.5" rx="18" fill="none" stroke="#00ADD8" stroke-opacity="0.35" stroke-width="1.5"/>
+  <circle cx="48" cy="50" r="26" fill="#00ADD8" fill-opacity="0.18" stroke="#00ADD8" stroke-width="1.5"/>
+  <text x="48" y="57" text-anchor="middle" font-size="17" font-weight="700" fill="#00ADD8" style="font-family:'Segoe UI',Inter,Arial,sans-serif">EW</text>
+  <text x="88" y="54" font-size="22" font-weight="700" fill="#f8fafc" style="font-family:'Segoe UI',Inter,Arial,sans-serif">Eways Scraper</text>
+  <text x="88" y="76" font-size="13" fill="#00ADD8" style="font-family:'Segoe UI',Inter,Arial,sans-serif">Backend automation</text>
+  <text x="24" y="120" font-size="14" fill="#94a3b8" style="font-family:'Segoe UI',Inter,Arial,sans-serif">Automates data processing and API</text><text x="24" y="140" font-size="14" fill="#94a3b8" style="font-family:'Segoe UI',Inter,Arial,sans-serif">communication for backend services.</text>
+  <rect x="24" y="170" width="37" height="24" rx="12" fill="#00ADD8" fill-opacity="0.16"/><text x="42" y="186" text-anchor="middle" font-size="12" font-weight="600" fill="#00ADD8" style="font-family:'Segoe UI',Inter,Arial,sans-serif">Go</text><rect x="69" y="170" width="59" height="24" rx="12" fill="#00ADD8" fill-opacity="0.16"/><text x="98" y="186" text-anchor="middle" font-size="12" font-weight="600" fill="#00ADD8" style="font-family:'Segoe UI',Inter,Arial,sans-serif">MySQL</text><rect x="136" y="170" width="44" height="24" rx="12" fill="#00ADD8" fill-opacity="0.16"/><text x="158" y="186" text-anchor="middle" font-size="12" font-weight="600" fill="#00ADD8" style="font-family:'Segoe UI',Inter,Arial,sans-serif">API</text>
+</g>
+<g transform="translate(400,0)">
+  <clipPath id="cp2"><rect width="380" height="210" rx="18"/></clipPath>
+  <g clip-path="url(#cp2)">
+    <rect width="380" height="210" fill="#0f172a"/>
+    <circle cx="360" cy="10" r="110" fill="#22c55e" fill-opacity="0.10"/>
+  </g>
+  <rect x="0.75" y="0.75" width="378.5" height="208.5" rx="18" fill="none" stroke="#22c55e" stroke-opacity="0.35" stroke-width="1.5"/>
+  <circle cx="48" cy="50" r="26" fill="#22c55e" fill-opacity="0.18" stroke="#22c55e" stroke-width="1.5"/>
+  <text x="48" y="57" text-anchor="middle" font-size="17" font-weight="700" fill="#22c55e" style="font-family:'Segoe UI',Inter,Arial,sans-serif">LP</text>
+  <text x="88" y="54" font-size="22" font-weight="700" fill="#f8fafc" style="font-family:'Segoe UI',Inter,Arial,sans-serif">LinkPulse</text>
+  <text x="88" y="76" font-size="13" fill="#22c55e" style="font-family:'Segoe UI',Inter,Arial,sans-serif">Self-hosted uptime monitor</text>
+  <text x="24" y="120" font-size="14" fill="#94a3b8" style="font-family:'Segoe UI',Inter,Arial,sans-serif">Scheduled HTTP checks, response-time</text><text x="24" y="140" font-size="14" fill="#94a3b8" style="font-family:'Segoe UI',Inter,Arial,sans-serif">history and incident tracking.</text>
+  <rect x="24" y="170" width="37" height="24" rx="12" fill="#22c55e" fill-opacity="0.16"/><text x="42" y="186" text-anchor="middle" font-size="12" font-weight="600" fill="#22c55e" style="font-family:'Segoe UI',Inter,Arial,sans-serif">Go</text><rect x="69" y="170" width="96" height="24" rx="12" fill="#22c55e" fill-opacity="0.16"/><text x="117" y="186" text-anchor="middle" font-size="12" font-weight="600" fill="#22c55e" style="font-family:'Segoe UI',Inter,Arial,sans-serif">Monitoring</text>
+</g>
+<g transform="translate(800,0)">
+  <clipPath id="cp3"><rect width="380" height="210" rx="18"/></clipPath>
+  <g clip-path="url(#cp3)">
+    <rect width="380" height="210" fill="#0f172a"/>
+    <circle cx="360" cy="10" r="110" fill="#38bdf8" fill-opacity="0.10"/>
+  </g>
+  <rect x="0.75" y="0.75" width="378.5" height="208.5" rx="18" fill="none" stroke="#38bdf8" stroke-opacity="0.35" stroke-width="1.5"/>
+  <circle cx="48" cy="50" r="26" fill="#38bdf8" fill-opacity="0.18" stroke="#38bdf8" stroke-width="1.5"/>
+  <text x="48" y="57" text-anchor="middle" font-size="17" font-weight="700" fill="#38bdf8" style="font-family:'Segoe UI',Inter,Arial,sans-serif">GD</text>
+  <text x="88" y="54" font-size="22" font-weight="700" fill="#f8fafc" style="font-family:'Segoe UI',Inter,Arial,sans-serif">GoDrop</text>
+  <text x="88" y="76" font-size="13" fill="#38bdf8" style="font-family:'Segoe UI',Inter,Arial,sans-serif">LAN file sharing</text>
+  <text x="24" y="120" font-size="14" fill="#94a3b8" style="font-family:'Segoe UI',Inter,Arial,sans-serif">Drag-and-drop uploads with random</text><text x="24" y="140" font-size="14" fill="#94a3b8" style="font-family:'Segoe UI',Inter,Arial,sans-serif">256-bit links and automatic expiry.</text>
+  <rect x="24" y="170" width="37" height="24" rx="12" fill="#38bdf8" fill-opacity="0.16"/><text x="42" y="186" text-anchor="middle" font-size="12" font-weight="600" fill="#38bdf8" style="font-family:'Segoe UI',Inter,Arial,sans-serif">Go</text><rect x="69" y="170" width="66" height="24" rx="12" fill="#38bdf8" fill-opacity="0.16"/><text x="102" y="186" text-anchor="middle" font-size="12" font-weight="600" fill="#38bdf8" style="font-family:'Segoe UI',Inter,Arial,sans-serif">Docker</text>
+</g>
+<g transform="translate(0,230)">
+  <clipPath id="cp4"><rect width="380" height="210" rx="18"/></clipPath>
+  <g clip-path="url(#cp4)">
+    <rect width="380" height="210" fill="#0f172a"/>
+    <circle cx="360" cy="10" r="110" fill="#F7DF1E" fill-opacity="0.10"/>
+  </g>
+  <rect x="0.75" y="0.75" width="378.5" height="208.5" rx="18" fill="none" stroke="#F7DF1E" stroke-opacity="0.35" stroke-width="1.5"/>
+  <circle cx="48" cy="50" r="26" fill="#F7DF1E" fill-opacity="0.18" stroke="#F7DF1E" stroke-width="1.5"/>
+  <text x="48" y="57" text-anchor="middle" font-size="17" font-weight="700" fill="#F7DF1E" style="font-family:'Segoe UI',Inter,Arial,sans-serif">DC</text>
+  <text x="88" y="54" font-size="22" font-weight="700" fill="#f8fafc" style="font-family:'Segoe UI',Inter,Arial,sans-serif">DISCONNECT</text>
+  <text x="88" y="76" font-size="13" fill="#F7DF1E" style="font-family:'Segoe UI',Inter,Arial,sans-serif">Browser mystery game</text>
+  <text x="24" y="120" font-size="14" fill="#94a3b8" style="font-family:'Segoe UI',Inter,Arial,sans-serif">Dark crime and hacker thriller played</text><text x="24" y="140" font-size="14" fill="#94a3b8" style="font-family:'Segoe UI',Inter,Arial,sans-serif">entirely in the browser.</text>
+  <rect x="24" y="170" width="96" height="24" rx="12" fill="#F7DF1E" fill-opacity="0.16"/><text x="72" y="186" text-anchor="middle" font-size="12" font-weight="600" fill="#F7DF1E" style="font-family:'Segoe UI',Inter,Arial,sans-serif">JavaScript</text><rect x="128" y="170" width="52" height="24" rx="12" fill="#F7DF1E" fill-opacity="0.16"/><text x="154" y="186" text-anchor="middle" font-size="12" font-weight="600" fill="#F7DF1E" style="font-family:'Segoe UI',Inter,Arial,sans-serif">Game</text>
+</g>
+<g transform="translate(400,230)">
+  <clipPath id="cp5"><rect width="380" height="210" rx="18"/></clipPath>
+  <g clip-path="url(#cp5)">
+    <rect width="380" height="210" fill="#0f172a"/>
+    <circle cx="360" cy="10" r="110" fill="#FFB13B" fill-opacity="0.10"/>
+  </g>
+  <rect x="0.75" y="0.75" width="378.5" height="208.5" rx="18" fill="none" stroke="#FFB13B" stroke-opacity="0.35" stroke-width="1.5"/>
+  <circle cx="48" cy="50" r="26" fill="#FFB13B" fill-opacity="0.18" stroke="#FFB13B" stroke-width="1.5"/>
+  <text x="48" y="57" text-anchor="middle" font-size="17" font-weight="700" fill="#FFB13B" style="font-family:'Segoe UI',Inter,Arial,sans-serif">PW</text>
+  <text x="88" y="54" font-size="22" font-weight="700" fill="#f8fafc" style="font-family:'Segoe UI',Inter,Arial,sans-serif">Paper War</text>
+  <text x="88" y="76" font-size="13" fill="#FFB13B" style="font-family:'Segoe UI',Inter,Arial,sans-serif">1v1 strategy against an AI</text>
+  <text x="24" y="120" font-size="14" fill="#94a3b8" style="font-family:'Segoe UI',Inter,Arial,sans-serif">Real-time battles drawn with SVG,</text><text x="24" y="140" font-size="14" fill="#94a3b8" style="font-family:'Segoe UI',Inter,Arial,sans-serif">with no engine or dependencies.</text>
+  <rect x="24" y="170" width="44" height="24" rx="12" fill="#FFB13B" fill-opacity="0.16"/><text x="46" y="186" text-anchor="middle" font-size="12" font-weight="600" fill="#FFB13B" style="font-family:'Segoe UI',Inter,Arial,sans-serif">SVG</text><rect x="76" y="170" width="96" height="24" rx="12" fill="#FFB13B" fill-opacity="0.16"/><text x="124" y="186" text-anchor="middle" font-size="12" font-weight="600" fill="#FFB13B" style="font-family:'Segoe UI',Inter,Arial,sans-serif">JavaScript</text>
+</g>
+<g transform="translate(800,230)">
+  <clipPath id="cp6"><rect width="380" height="210" rx="18"/></clipPath>
+  <g clip-path="url(#cp6)">
+    <rect width="380" height="210" fill="#0f172a"/>
+    <circle cx="360" cy="10" r="110" fill="#a78bfa" fill-opacity="0.10"/>
+  </g>
+  <rect x="0.75" y="0.75" width="378.5" height="208.5" rx="18" fill="none" stroke="#a78bfa" stroke-opacity="0.35" stroke-width="1.5"/>
+  <circle cx="48" cy="50" r="26" fill="#a78bfa" fill-opacity="0.18" stroke="#a78bfa" stroke-width="1.5"/>
+  <text x="48" y="57" text-anchor="middle" font-size="17" font-weight="700" fill="#a78bfa" style="font-family:'Segoe UI',Inter,Arial,sans-serif">WT</text>
+  <text x="88" y="54" font-size="22" font-weight="700" fill="#f8fafc" style="font-family:'Segoe UI',Inter,Arial,sans-serif">WebTools</text>
+  <text x="88" y="76" font-size="13" fill="#a78bfa" style="font-family:'Segoe UI',Inter,Arial,sans-serif">Offline developer utilities</text>
+  <text x="24" y="120" font-size="14" fill="#94a3b8" style="font-family:'Segoe UI',Inter,Arial,sans-serif">JSON, Base64, regex, hashes and more,</text><text x="24" y="140" font-size="14" fill="#94a3b8" style="font-family:'Segoe UI',Inter,Arial,sans-serif">installable as a PWA.</text>
+  <rect x="24" y="170" width="44" height="24" rx="12" fill="#a78bfa" fill-opacity="0.16"/><text x="46" y="186" text-anchor="middle" font-size="12" font-weight="600" fill="#a78bfa" style="font-family:'Segoe UI',Inter,Arial,sans-serif">PWA</text><rect x="76" y="170" width="59" height="24" rx="12" fill="#a78bfa" fill-opacity="0.16"/><text x="106" y="186" text-anchor="middle" font-size="12" font-weight="600" fill="#a78bfa" style="font-family:'Segoe UI',Inter,Arial,sans-serif">Tools</text>
+</g>
+</svg>

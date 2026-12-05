@@ -1,8 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:00ADD8,100:0f172a&height=220&section=header&text=Radoon&fontSize=72&fontColor=ffffff&fontAlignY=38&desc=Go%20Backend%20Engineer%20%7C%20Web%20Developer&descAlignY=60&descSize=22&animation=fadeIn" alt="Radoon banner" />
-
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=22&duration=2800&pause=900&color=00ADD8&center=true&vCenter=true&width=820&lines=Go+%28Golang%29+Backend+Developer;Building+scalable+web+applications;FiveM+%2F+VMP+script+developer;Computer+Science+%40+Shahid+Chamran+University;Code+%E2%80%A2+Learn+%E2%80%A2+Build+%E2%80%A2+Improve" alt="Typing animation" />
+<img src="assets/hero.svg" width="100%" alt="Hey, I'm Radoon. Go Backend Engineer and Web Developer" />
 
 <br/>
 
@@ -16,27 +14,25 @@
 
 <table>
 <tr>
-<td width="50%" valign="top">
+<td width="60%" valign="top">
 
-### 👨‍💻 About Me
+### 👋 About me
 
-I'm a **Programmer and Web Developer** with **3+ years** of experience building websites, applications and optimizing digital products.
+I'm a **programmer and web developer** with **3+ years** of experience building websites, applications and digital products that are fast, clean and easy to maintain.
 
 🎓 Computer Science student at **Shahid Chamran University of Ahvaz**
 
-🎯 **Focus:** Go backend, scalable services, clean architecture
-
-🌱 **Currently learning:** System Design · Cloud Technologies
+🐹 My main focus is **Go backend development**, with an interest in scalable services and clean architecture.
 
 </td>
-<td width="50%" valign="top">
+<td width="40%" valign="top">
 
-### 🎯 Current Goals
+### 🎯 Right now
 
-- 🐹 Become a professional **Backend Engineer**
-- 🏗️ Ship **scalable** applications
-- 🌍 Contribute to **open source** projects
-- 🧠 Keep learning every day
+- 🧠 Learning **System Design**
+- ☁️ Exploring **Cloud Technologies**
+- 🏗️ Building **scalable applications**
+- 🌍 Contributing to **open source**
 
 </td>
 </tr>
@@ -44,74 +40,68 @@ I'm a **Programmer and Web Developer** with **3+ years** of experience building 
 
 ---
 
-## 🧰 Tech Stack
+## 🧰 Tech stack
 
 <div align="center">
 
-**Languages**
-
-<img src="https://skillicons.dev/icons?i=go,php,java,kotlin,javascript,lua" />
-
-**Web**
-
-<img src="https://skillicons.dev/icons?i=html,css,bootstrap,wordpress,react,tailwind" />
-
-**Data & Tools**
-
-<img src="https://skillicons.dev/icons?i=mysql,git,github,linux,vscode,windows" />
+<img src="https://skillicons.dev/icons?i=go,php,java,kotlin,javascript,lua&perline=12" />
+<img src="https://skillicons.dev/icons?i=html,css,bootstrap,wordpress,react,tailwind&perline=12" />
+<img src="https://skillicons.dev/icons?i=mysql,git,github,linux,vscode,windows&perline=12" />
 
 </div>
 
 ---
 
-## 🚀 Featured Projects
+## 🚀 Featured projects
+
+<div align="center">
+<img src="assets/projects.svg" width="100%" alt="Featured projects" />
+</div>
+
+---
+
+## 🧩 FiveM scripts · [codsi.ir](https://codsi.ir/fivem/)
+
+Free, open base resources for **FiveM / VMP** servers, supporting **ESX, QBCore and QBox**.
+
+<div align="center">
+<img src="assets/codsi.svg" width="100%" alt="codsi.ir FiveM resources" />
+</div>
+
+---
+
+## 💼 Experience & client work
 
 <table>
 <tr>
-<td width="50%" valign="top">
+<td width="33%" valign="top">
 
-#### 🐹 Eways Scraper
-Backend automation project in **Go**.
+#### 🌐 Web Developer
+**Elkoob** · *2019 – 2022*
 
-![Go](https://img.shields.io/badge/Go-00ADD8?style=flat-square&logo=go&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
-
-- Data processing automation
-- Backend services & API communication
+- Built **10+ websites** from scratch, without templates
+- Improved performance and loading speed
+- Applied SEO and worked with design and content teams
 
 </td>
-<td width="50%" valign="top">
+<td width="33%" valign="top">
 
 #### 🛒 Zon Web
-E-commerce website — full build from design to launch.
+**E-commerce website**
 
-![WordPress](https://img.shields.io/badge/WordPress-21759B?style=flat-square&logo=wordpress&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
-
-- Custom development · SEO · Responsive design
+- Custom website development
+- SEO optimization and performance improvements
+- Responsive design
 
 </td>
-</tr>
-<tr>
-<td width="50%" valign="top">
+<td width="33%" valign="top">
 
 #### 🌸 Omid Flower
-Business website with a focus on UX and search visibility.
+**Business website**
 
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
-
-- Responsive UI · SEO · UX improvements
-
-</td>
-<td width="50%" valign="top">
-
-#### 🔗 LinkPulse
-Lightweight, self-hosted **uptime monitor** in Go.
-
-![Go](https://img.shields.io/badge/Go-00ADD8?style=flat-square&logo=go&logoColor=white)
-
-- Scheduled HTTP checks · response-time history · incidents
+- User experience improvement
+- Responsive UI
+- Search engine optimization
 
 </td>
 </tr>
@@ -119,104 +109,22 @@ Lightweight, self-hosted **uptime monitor** in Go.
 
 ---
 
-## 🎮 Games & Tools
-
-<table>
-<tr>
-<td width="33%" align="center" valign="top">
-
-### 🕹️ DISCONNECT
-Browser mystery game<br/>(dark crime / hacker thriller)
-
-![JS](https://img.shields.io/badge/Vanilla%20JS-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-
-</td>
-<td width="33%" align="center" valign="top">
-
-### ⚔️ Paper War
-1v1 real-time strategy vs AI<br/>(pure SVG + JavaScript)
-
-![SVG](https://img.shields.io/badge/SVG-FFB13B?style=flat-square&logo=svg&logoColor=black)
-
-</td>
-<td width="33%" align="center" valign="top">
-
-### 🧪 WebTools
-Offline-ready developer utilities<br/>(JSON, Base64, regex, hashes…)
-
-![PWA](https://img.shields.io/badge/PWA-5A0FC8?style=flat-square&logo=pwa&logoColor=white)
-
-</td>
-</tr>
-<tr>
-<td width="33%" align="center" valign="top">
-
-### 📦 GoDrop
-Self-hosted LAN file sharing<br/>with expiring, random links
-
-![Go](https://img.shields.io/badge/Go-00ADD8?style=flat-square&logo=go&logoColor=white)
-
-</td>
-<td width="33%" align="center" valign="top">
-
-### 🧠 Learning Lab
-New projects in progress
-
-![Status](https://img.shields.io/badge/status-in%20progress-orange?style=flat-square)
-
-</td>
-<td width="33%" align="center" valign="top">
-
-### 🏘️ 60km Roleplay
-FiveM / VMP roleplay server resources
-
-![Lua](https://img.shields.io/badge/Lua-2C2D72?style=flat-square&logo=lua&logoColor=white)
-
-</td>
-</tr>
-</table>
-
----
-
-## 🧩 FiveM Scripts · codsi.ir
-
-Free, open base resources for FiveM / VMP servers, supporting **ESX, QBCore and QBox**:
-
-| Resource | What it does |
-|---|---|
-| 🌉 **[codsi_bridge](https://github.com/radoon05/fivem-codsi-bridge)** | One API for player, job, money, inventory and vehicles across frameworks |
-| 🔤 **[codsi_ui](https://github.com/radoon05/fivem-codsi-ui)** | Persian (RTL) support for NUI pages, Vazirmatn font, native help-text routing |
-| 🪪 **[codsi_idcard](https://github.com/radoon05/fivem-codsi-idcard)** | Graphic national ID card with `/idcard` and `/showid` |
-| 📍 **[codsi_blips](https://github.com/radoon05/fivem-codsi-blips)** | Manage every fixed map blip from one `config.lua` file |
-
----
-
-## 💼 Experience
-
-**Web Developer — Elkoob** · *2019 – 2022*
-
-- Developed **10+ websites** built from scratch, without ready-made templates
-- Improved performance and loading speed
-- Applied SEO principles and collaborated with design and content teams
-
----
-
-## 📊 GitHub Stats
+## 📊 GitHub stats
 
 <div align="center">
 
-<img height="170" alt="Radoon's GitHub stats" src="https://github-readme-stats.vercel.app/api?username=radoon05&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" />
+<img height="170" alt="GitHub stats" src="https://github-readme-stats.vercel.app/api?username=radoon05&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" />
 <img height="170" alt="Top languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=radoon05&layout=compact&theme=tokyonight&hide_border=true" />
 
-<br/>
+<br/><br/>
 
 <img alt="Contribution graph" src="https://github-readme-activity-graph.vercel.app/graph?username=radoon05&theme=tokyo-night&hide_border=true&area=true" />
 
-<br/>
+<br/><br/>
 
 <img alt="GitHub trophies" src="https://github-profile-trophy.vercel.app/?username=radoon05&theme=tokyonight&no-frame=true&margin-w=15&row=1" />
 
-<br/>
+<br/><br/>
 
 <img alt="Contribution snake" src="https://raw.githubusercontent.com/radoon05/radoon05/output/github-contribution-grid-snake.svg" />
 
@@ -234,6 +142,6 @@ Free, open base resources for FiveM / VMP servers, supporting **ESX, QBCore and 
 
 <br/>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:00ADD8,100:0f172a&height=110&section=footer&text=Code%20•%20Learn%20•%20Build%20•%20Improve&fontSize=18&fontColor=ffffff" alt="Footer" />
+*Code · Learn · Build · Improve*
 
 </div>
