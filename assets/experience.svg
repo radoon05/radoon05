@@ -1,0 +1,91 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1180" height="420" viewBox="0 0 1180 420" role="img" aria-label="Projects I have built: FiveM servers and websites">
+<style>
+@keyframes glow { 0%,100% { opacity:.85 } 50% { opacity:1 } }
+@media (prefers-reduced-motion: reduce) { * { animation:none !important } }
+</style>
+<text x="0" y="24" font-size="13" font-weight="700" letter-spacing="3" fill="#f59e0b" style="font-family:'Segoe UI',Inter,Arial,sans-serif">FIVEM SERVERS</text><rect x="0" y="34" width="1132" height="1" fill="#f59e0b" fill-opacity="0.25"/><text x="0" y="220" font-size="13" font-weight="700" letter-spacing="3" fill="#38bdf8" style="font-family:'Segoe UI',Inter,Arial,sans-serif">WEBSITES</text><rect x="0" y="230" width="1132" height="1" fill="#38bdf8" fill-opacity="0.25"/>
+<g transform="translate(0,40)">
+  <clipPath id="ce1"><rect width="380" height="170" rx="18"/></clipPath>
+  <g clip-path="url(#ce1)">
+    <rect width="380" height="170" fill="#0f172a"/>
+    <circle cx="360" cy="10" r="110" fill="#f59e0b" fill-opacity="0.10"/>
+  </g>
+  <rect x="0.75" y="0.75" width="378.5" height="168.5" rx="18" fill="none" stroke="#f59e0b" stroke-opacity="0.35" stroke-width="1.5"/>
+  <circle cx="48" cy="50" r="26" fill="#f59e0b" fill-opacity="0.18" stroke="#f59e0b" stroke-width="1.5"/>
+  <text x="48" y="57" text-anchor="middle" font-size="17" font-weight="700" fill="#f59e0b" style="font-family:'Segoe UI',Inter,Arial,sans-serif">60</text>
+  <text x="88" y="54" font-size="22" font-weight="700" fill="#f8fafc" style="font-family:'Segoe UI',Inter,Arial,sans-serif">60km</text>
+  <text x="88" y="76" font-size="13" fill="#f59e0b" style="font-family:'Segoe UI',Inter,Arial,sans-serif">FiveM server development</text>
+  <text x="24" y="100" font-size="14" fill="#94a3b8" style="font-family:'Segoe UI',Inter,Arial,sans-serif">Server development for the FiveM platform.</text>
+  <rect x="24" y="130" width="59" height="24" rx="12" fill="#f59e0b" fill-opacity="0.16"/><text x="54" y="146" text-anchor="middle" font-size="12" font-weight="600" fill="#f59e0b" style="font-family:'Segoe UI',Inter,Arial,sans-serif">FiveM</text><rect x="91" y="130" width="44" height="24" rx="12" fill="#f59e0b" fill-opacity="0.16"/><text x="113" y="146" text-anchor="middle" font-size="12" font-weight="600" fill="#f59e0b" style="font-family:'Segoe UI',Inter,Arial,sans-serif">Lua</text>
+</g>
+<g transform="translate(400,40)">
+  <clipPath id="ce2"><rect width="380" height="170" rx="18"/></clipPath>
+  <g clip-path="url(#ce2)">
+    <rect width="380" height="170" fill="#0f172a"/>
+    <circle cx="360" cy="10" r="110" fill="#f59e0b" fill-opacity="0.10"/>
+  </g>
+  <rect x="0.75" y="0.75" width="378.5" height="168.5" rx="18" fill="none" stroke="#f59e0b" stroke-opacity="0.35" stroke-width="1.5"/>
+  <circle cx="48" cy="50" r="26" fill="#f59e0b" fill-opacity="0.18" stroke="#f59e0b" stroke-width="1.5"/>
+  <text x="48" y="57" text-anchor="middle" font-size="17" font-weight="700" fill="#f59e0b" style="font-family:'Segoe UI',Inter,Arial,sans-serif">OM</text>
+  <text x="88" y="54" font-size="22" font-weight="700" fill="#f8fafc" style="font-family:'Segoe UI',Inter,Arial,sans-serif">Omega</text>
+  <text x="88" y="76" font-size="13" fill="#f59e0b" style="font-family:'Segoe UI',Inter,Arial,sans-serif">FiveM server development</text>
+  <text x="24" y="100" font-size="14" fill="#94a3b8" style="font-family:'Segoe UI',Inter,Arial,sans-serif">Server development for the FiveM platform.</text>
+  <rect x="24" y="130" width="59" height="24" rx="12" fill="#f59e0b" fill-opacity="0.16"/><text x="54" y="146" text-anchor="middle" font-size="12" font-weight="600" fill="#f59e0b" style="font-family:'Segoe UI',Inter,Arial,sans-serif">FiveM</text><rect x="91" y="130" width="44" height="24" rx="12" fill="#f59e0b" fill-opacity="0.16"/><text x="113" y="146" text-anchor="middle" font-size="12" font-weight="600" fill="#f59e0b" style="font-family:'Segoe UI',Inter,Arial,sans-serif">Lua</text>
+</g>
+<g transform="translate(800,40)">
+  <clipPath id="ce3"><rect width="380" height="170" rx="18"/></clipPath>
+  <g clip-path="url(#ce3)">
+    <rect width="380" height="170" fill="#0f172a"/>
+    <circle cx="360" cy="10" r="110" fill="#f59e0b" fill-opacity="0.10"/>
+  </g>
+  <rect x="0.75" y="0.75" width="378.5" height="168.5" rx="18" fill="none" stroke="#f59e0b" stroke-opacity="0.35" stroke-width="1.5"/>
+  <circle cx="48" cy="50" r="26" fill="#f59e0b" fill-opacity="0.18" stroke="#f59e0b" stroke-width="1.5"/>
+  <text x="48" y="57" text-anchor="middle" font-size="17" font-weight="700" fill="#f59e0b" style="font-family:'Segoe UI',Inter,Arial,sans-serif">PC</text>
+  <text x="88" y="54" font-size="22" font-weight="700" fill="#f8fafc" style="font-family:'Segoe UI',Inter,Arial,sans-serif">Parsian City</text>
+  <text x="88" y="76" font-size="13" fill="#f59e0b" style="font-family:'Segoe UI',Inter,Arial,sans-serif">FiveM server development</text>
+  <text x="24" y="100" font-size="14" fill="#94a3b8" style="font-family:'Segoe UI',Inter,Arial,sans-serif">Server development for the FiveM platform.</text>
+  <rect x="24" y="130" width="59" height="24" rx="12" fill="#f59e0b" fill-opacity="0.16"/><text x="54" y="146" text-anchor="middle" font-size="12" font-weight="600" fill="#f59e0b" style="font-family:'Segoe UI',Inter,Arial,sans-serif">FiveM</text><rect x="91" y="130" width="44" height="24" rx="12" fill="#f59e0b" fill-opacity="0.16"/><text x="113" y="146" text-anchor="middle" font-size="12" font-weight="600" fill="#f59e0b" style="font-family:'Segoe UI',Inter,Arial,sans-serif">Lua</text>
+</g>
+<g transform="translate(0,236)">
+  <clipPath id="ce4"><rect width="380" height="170" rx="18"/></clipPath>
+  <g clip-path="url(#ce4)">
+    <rect width="380" height="170" fill="#0f172a"/>
+    <circle cx="360" cy="10" r="110" fill="#38bdf8" fill-opacity="0.10"/>
+  </g>
+  <rect x="0.75" y="0.75" width="378.5" height="168.5" rx="18" fill="none" stroke="#38bdf8" stroke-opacity="0.35" stroke-width="1.5"/>
+  <circle cx="48" cy="50" r="26" fill="#38bdf8" fill-opacity="0.18" stroke="#38bdf8" stroke-width="1.5"/>
+  <text x="48" y="57" text-anchor="middle" font-size="17" font-weight="700" fill="#38bdf8" style="font-family:'Segoe UI',Inter,Arial,sans-serif">CX</text>
+  <text x="88" y="54" font-size="22" font-weight="700" fill="#f8fafc" style="font-family:'Segoe UI',Inter,Arial,sans-serif">codsi.ir</text>
+  <text x="88" y="76" font-size="13" fill="#38bdf8" style="font-family:'Segoe UI',Inter,Arial,sans-serif">Website</text>
+  <text x="24" y="100" font-size="14" fill="#94a3b8" style="font-family:'Segoe UI',Inter,Arial,sans-serif">Website for the codsi FiveM scripts.</text>
+  <rect x="24" y="130" width="44" height="24" rx="12" fill="#38bdf8" fill-opacity="0.16"/><text x="46" y="146" text-anchor="middle" font-size="12" font-weight="600" fill="#38bdf8" style="font-family:'Segoe UI',Inter,Arial,sans-serif">Web</text><rect x="76" y="130" width="59" height="24" rx="12" fill="#38bdf8" fill-opacity="0.16"/><text x="106" y="146" text-anchor="middle" font-size="12" font-weight="600" fill="#38bdf8" style="font-family:'Segoe UI',Inter,Arial,sans-serif">FiveM</text>
+</g>
+<g transform="translate(400,236)">
+  <clipPath id="ce5"><rect width="380" height="170" rx="18"/></clipPath>
+  <g clip-path="url(#ce5)">
+    <rect width="380" height="170" fill="#0f172a"/>
+    <circle cx="360" cy="10" r="110" fill="#38bdf8" fill-opacity="0.10"/>
+  </g>
+  <rect x="0.75" y="0.75" width="378.5" height="168.5" rx="18" fill="none" stroke="#38bdf8" stroke-opacity="0.35" stroke-width="1.5"/>
+  <circle cx="48" cy="50" r="26" fill="#38bdf8" fill-opacity="0.18" stroke="#38bdf8" stroke-width="1.5"/>
+  <text x="48" y="57" text-anchor="middle" font-size="17" font-weight="700" fill="#38bdf8" style="font-family:'Segoe UI',Inter,Arial,sans-serif">TG</text>
+  <text x="88" y="54" font-size="22" font-weight="700" fill="#f8fafc" style="font-family:'Segoe UI',Inter,Arial,sans-serif">topguard.ir</text>
+  <text x="88" y="76" font-size="13" fill="#38bdf8" style="font-family:'Segoe UI',Inter,Arial,sans-serif">Website</text>
+  <text x="24" y="100" font-size="14" fill="#94a3b8" style="font-family:'Segoe UI',Inter,Arial,sans-serif">Website design and development.</text>
+  <rect x="24" y="130" width="44" height="24" rx="12" fill="#38bdf8" fill-opacity="0.16"/><text x="46" y="146" text-anchor="middle" font-size="12" font-weight="600" fill="#38bdf8" style="font-family:'Segoe UI',Inter,Arial,sans-serif">Web</text>
+</g>
+<g transform="translate(800,236)">
+  <clipPath id="ce6"><rect width="380" height="170" rx="18"/></clipPath>
+  <g clip-path="url(#ce6)">
+    <rect width="380" height="170" fill="#0f172a"/>
+    <circle cx="360" cy="10" r="110" fill="#38bdf8" fill-opacity="0.10"/>
+  </g>
+  <rect x="0.75" y="0.75" width="378.5" height="168.5" rx="18" fill="none" stroke="#38bdf8" stroke-opacity="0.35" stroke-width="1.5"/>
+  <circle cx="48" cy="50" r="26" fill="#38bdf8" fill-opacity="0.18" stroke="#38bdf8" stroke-width="1.5"/>
+  <text x="48" y="57" text-anchor="middle" font-size="17" font-weight="700" fill="#38bdf8" style="font-family:'Segoe UI',Inter,Arial,sans-serif">HM</text>
+  <text x="88" y="54" font-size="22" font-weight="700" fill="#f8fafc" style="font-family:'Segoe UI',Inter,Arial,sans-serif">highmodeboutique.ir</text>
+  <text x="88" y="76" font-size="13" fill="#38bdf8" style="font-family:'Segoe UI',Inter,Arial,sans-serif">Online store</text>
+  <text x="24" y="100" font-size="14" fill="#94a3b8" style="font-family:'Segoe UI',Inter,Arial,sans-serif">Online men's clothing store.</text>
+  <rect x="24" y="130" width="44" height="24" rx="12" fill="#38bdf8" fill-opacity="0.16"/><text x="46" y="146" text-anchor="middle" font-size="12" font-weight="600" fill="#38bdf8" style="font-family:'Segoe UI',Inter,Arial,sans-serif">Web</text><rect x="76" y="130" width="96" height="24" rx="12" fill="#38bdf8" fill-opacity="0.16"/><text x="124" y="146" text-anchor="middle" font-size="12" font-weight="600" fill="#38bdf8" style="font-family:'Segoe UI',Inter,Arial,sans-serif">E-commerce</text>
+</g>
+</svg>

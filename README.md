@@ -44,11 +44,29 @@ I'm a **programmer and web developer** with **3+ years** of experience building 
 
 <div align="center">
 
+**Languages**
+
 <img src="https://skillicons.dev/icons?i=go,php,java,kotlin,javascript,lua&perline=12" />
+
+**Web**
+
 <img src="https://skillicons.dev/icons?i=html,css,bootstrap,wordpress,react,tailwind&perline=12" />
+
+**Data & tools**
+
 <img src="https://skillicons.dev/icons?i=mysql,git,github,linux,vscode,windows&perline=12" />
 
 </div>
+
+---
+
+## 🏗️ Experience
+
+<div align="center">
+<img src="assets/experience.svg" width="100%" alt="FiveM servers and websites I have built" />
+</div>
+
+**Web Developer · Elkoob** *(2019 – 2022)*: built 10+ websites from scratch, improved loading speed, and applied SEO principles while working with design and content teams.
 
 ---
 
@@ -70,64 +88,14 @@ Free, open base resources for **FiveM / VMP** servers, supporting **ESX, QBCore 
 
 ---
 
-## 💼 Experience & client work
-
-<table>
-<tr>
-<td width="33%" valign="top">
-
-#### 🌐 Web Developer
-**Elkoob** · *2019 – 2022*
-
-- Built **10+ websites** from scratch, without templates
-- Improved performance and loading speed
-- Applied SEO and worked with design and content teams
-
-</td>
-<td width="33%" valign="top">
-
-#### 🛒 Zon Web
-**E-commerce website**
-
-- Custom website development
-- SEO optimization and performance improvements
-- Responsive design
-
-</td>
-<td width="33%" valign="top">
-
-#### 🌸 Omid Flower
-**Business website**
-
-- User experience improvement
-- Responsive UI
-- Search engine optimization
-
-</td>
-</tr>
-</table>
-
----
-
 ## 📊 GitHub stats
 
 <div align="center">
-
-<img height="170" alt="GitHub stats" src="https://github-readme-stats.vercel.app/api?username=radoon05&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" />
-<img height="170" alt="Top languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=radoon05&layout=compact&theme=tokyonight&hide_border=true" />
+<img src="assets/stats.svg" width="100%" alt="GitHub stats" />
 
 <br/><br/>
 
-<img alt="Contribution graph" src="https://github-readme-activity-graph.vercel.app/graph?username=radoon05&theme=tokyo-night&hide_border=true&area=true" />
-
-<br/><br/>
-
-<img alt="GitHub trophies" src="https://github-profile-trophy.vercel.app/?username=radoon05&theme=tokyonight&no-frame=true&margin-w=15&row=1" />
-
-<br/><br/>
-
-<img alt="Contribution snake" src="https://raw.githubusercontent.com/radoon05/radoon05/output/github-contribution-grid-snake.svg" />
-
+<img src="https://raw.githubusercontent.com/radoon05/radoon05/output/github-contribution-grid-snake.svg" alt="Contribution snake" />
 </div>
 
 ---
